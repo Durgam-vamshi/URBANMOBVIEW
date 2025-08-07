@@ -1,0 +1,25 @@
+{
+  "[project]/src/Components/LoadingPage.js [client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/src/Components/LoadingPage.js [client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/src_Components_LoadingPage_ec35f153.js",
+      "static/chunks/src_Components_LoadingPage_4112778a.js"
+    ]
+  },
+  "[project]/src/Components/FloorPlans.js [client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/src/Components/FloorPlans.js [client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/src_Components_3eb27f39._.js",
+      "static/chunks/src_Components_FloorPlans_37d1cabd.js",
+      "static/chunks/src_Components_FloorPlans_4112778a.js"
+    ]
+  },
+  "[project]/src/Components/Footer.js [client] (ecmascript, next/dynamic entry)": {
+    "id": "[project]/src/Components/Footer.js [client] (ecmascript, next/dynamic entry)",
+    "files": [
+      "static/chunks/src_Components_41eaf375._.js",
+      "static/chunks/src_Components_Footer_ebfd8756.js",
+      "static/chunks/src_Components_Footer_4112778a.js"
+    ]
+  }
+}

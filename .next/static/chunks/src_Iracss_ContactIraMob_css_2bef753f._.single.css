@@ -1,0 +1,89 @@
+/* [project]/src/Iracss/ContactIraMob.css [client] (css) */
+@media (width <= 756px) {
+  .contactus_title {
+    color: #cd9c40;
+    font-size: 24px;
+    font-family: Cormorant, serif !important;
+    font-weight: lighter !important;
+  }
+
+  .contactus_s_btn {
+    text-transform: none;
+    width: 150%;
+    height: 45px;
+    line-height: inherit;
+    color: #fff;
+    background-color: #cd9c40;
+    border: none;
+    border-radius: 5px;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    padding: 1px 6px;
+    display: flex;
+    font-family: Poppins, sans-serif !important;
+    font-size: 11px !important;
+  }
+
+  .form-control {
+    appearance: none;
+    width: 100%;
+    margin: 0;
+    padding: .375rem .75rem;
+    font-weight: 400;
+    line-height: 1.5;
+    display: block;
+    color: #6c757d !important;
+    border-radius: 5px !important;
+    height: 35px !important;
+    font-family: sans-serif !important;
+    font-size: 12px !important;
+  }
+
+  .contactus_sh {
+    font-size: 14px !important;
+  }
+
+  .contactus_fp_btn {
+    color: #fff;
+    border: 1px solid #fff;
+    border-radius: 5px;
+    justify-content: center;
+    align-items: center;
+    width: 150%;
+    height: 45px;
+    font-size: 11px;
+    display: flex;
+    background-color: #08232a !important;
+    font-family: Poppins, sans-serif !important;
+  }
+}
+
+@media (width <= 768px) {
+  .contactus_sh {
+    font-size: 14px !important;
+  }
+
+  .contactus_input {
+    border-radius: 5px !important;
+    height: 35px !important;
+    font-size: 12px !important;
+  }
+
+  input {
+    margin: 0;
+  }
+
+  .checkLabel {
+    font-weight: 200;
+    font-size: 8px !important;
+  }
+
+  .contactus_s_btn, .contactus_fp_btn {
+    border-radius: 5px;
+    height: 45px;
+    font-size: 10px !important;
+  }
+}
+
+/*# sourceMappingURL=src_Iracss_ContactIraMob_css_2bef753f._.single.css.map*/

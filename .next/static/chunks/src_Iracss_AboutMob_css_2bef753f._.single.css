@@ -1,0 +1,57 @@
+/* [project]/src/Iracss/AboutMob.css [client] (css) */
+@media (width <= 768px) {
+  .Title {
+    color: #cd9c40;
+    font-size: 8px;
+    font-size: 8px "Nunito Sans", sans-serif !important;
+  }
+
+  .fw-bold {
+    font-weight: 700 !important;
+  }
+
+  .title-container {
+    border-radius: 23px;
+    height: 23px;
+  }
+
+  .aboutdataheading {
+    color: #08232a;
+    font-size: 18px !important;
+  }
+
+  .AboutProjectText {
+    font-size: 14px;
+    color: #08232a !important;
+    font-family: Nunito Sans, sans-serif !important;
+  }
+
+  .aboutdata {
+    font-family: Nunito Sans, sans-serif;
+    font-size: 14px;
+  }
+
+  .AbTbg {
+    background: #f8f9fe;
+    border-radius: 2px;
+    height: 23px;
+    width: 108.25px !important;
+  }
+
+  .AboutHeading {
+    letter-spacing: .26px;
+    color: #212529;
+    font-size: 24px;
+    line-height: 35px;
+    font-family: Cormorant, serif !important;
+  }
+
+  .AboutTitleWrapper {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+  }
+}
+
+/*# sourceMappingURL=src_Iracss_AboutMob_css_2bef753f._.single.css.map*/

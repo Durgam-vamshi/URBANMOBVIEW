@@ -1,0 +1,110 @@
+.page {
+  --gray-rgb: 0, 0, 0;
+  --gray-alpha-200: rgba(var(--gray-rgb), 0.08);
+  --gray-alpha-100: rgba(var(--gray-rgb), 0.05);
+  --button-primary-hover: #383838;
+  --button-secondary-hover: #f2f2f2;
+
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+  overflow-x: hidden;
+
+  /* Overlay + Image combined */
+
+  background-color: #ffff !important;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  font-family: var(--font-geist-sans);
+  box-sizing: border-box;
+}
+
+
+.main {
+
+  background:
+    url('../assets/UrImages/desktop/c5.webp');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  /* align-items: center; */
+  /* justify-content: flex-end; */
+  flex-direction: column;
+  width: 100vw;
+  /* height: 100vh; */
+}
+
+
+
+
+@media (max-width: 600px) {
+  .main {
+    background:
+      linear-gradient(to top, rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0)),
+      url('../assets/UrImages/mobile/Maskgroup.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+}
+
+
+@media (max-width: 1024px) {
+  .main {
+
+    padding: 0;
+  }
+
+  .page {
+    padding: 0;
+    overflow-x: hidden;
+  }
+}
+
+/* Small Tablets & Large Phones */
+@media (max-width: 768px) {
+  .main {
+
+    padding: 0;
+  }
+
+  .page {
+    padding: 0;
+    overflow-x: hidden;
+  }
+}
+
+/* Phones */
+@media (max-width: 480px) {
+  .main {
+
+    padding: 0;
+  }
+
+  .page {
+    padding: 0;
+    overflow-x: hidden;
+  }
+}
+
+/* Very Small Phones (iPhone SE, etc.) */
+@media (max-width: 375px) {
+  .main {
+    padding: 0;
+  }
+
+  .page {
+    padding: 0;
+    overflow-x: hidden;
+  }
+}
+
+.galleryimage {
+  width: 100% !important;
+}

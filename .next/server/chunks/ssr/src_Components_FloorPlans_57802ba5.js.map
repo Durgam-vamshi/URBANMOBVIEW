@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 7, "column": 0}, "map": {"version":3,"sources":["file:///C:/Users/dell/Downloads/urban/src/Components/FloorPlans.js"],"sourcesContent":["import dynamic from 'next/dynamic';\r\nimport { useMediaQuery } from 'react-responsive';\r\nconst Component8mv = dynamic(() => import('./Component8mv'));\r\nconst Component8dv = dynamic(() => import('./Component8dv'));\r\n\r\nexport default function FloorPlans(){\r\n    const isMobile = useMediaQuery({ query: '(min-width: 1024px)' });\r\n    return isMobile ? <Component8dv/>: <Component8mv/> \r\n}\r\n"],"names":[],"mappings":";;;;AAAA;AACA;;;;;;AACA,MAAM,eAAe,CAAA,GAAA,wHAAA,CAAA,UAAO,AAAD,EAAE;;;;;;;AAC7B,MAAM,eAAe,CAAA,GAAA,wHAAA,CAAA,UAAO,AAAD,EAAE;;;;;;;AAEd,SAAS;IACpB,MAAM,WAAW,CAAA,GAAA,+HAAA,CAAA,gBAAa,AAAD,EAAE;QAAE,OAAO;IAAsB;IAC9D,OAAO,yBAAW,qKAAC;;;;6BAAgB,qKAAC;;;;;AACxC","debugId":null}}]
+}

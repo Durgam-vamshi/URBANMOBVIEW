@@ -1,0 +1,58 @@
+@media (max-width:768px) {
+    .Title {
+        font-size: 8px;
+        color: #cd9c40;
+        font-size: 8px "Nunito Sans", sans-serif !important;
+    }
+
+
+    .fw-bold {
+        font-weight: 700 !important;
+    }
+
+    .title-container {
+        height: 23px;
+        border-radius: 23px;
+    }
+
+    .aboutdataheading {
+        color: #08232A;
+        font-size: 18px !important;
+    }
+
+    .AboutProjectText {
+        font-size: 14px;
+        color: #08232A !important;
+        font-family: "Nunito Sans", sans-serif !important;
+    }
+
+
+    .aboutdata {
+        font-size: 14px;
+        font-family: 'Nunito Sans', sans-serif;
+    }
+
+
+    .AbTbg {
+        height: 23px;
+        border-radius: 2px;
+        background: #f8f9fe;
+        width: 108.25px !important;
+    }
+
+    .AboutHeading {
+        font-size: 24px;
+        line-height: 35px;
+        letter-spacing: .26px;
+        color: #212529;
+        font-family: Cormorant, serif !important;
+    }
+
+
+    .AboutTitleWrapper {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+}
