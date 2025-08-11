@@ -1,0 +1,189 @@
+  <div>
+          <section
+            className="container my-3 my-lg-5 ps-lg-5 align-items-center w-100"
+            id="home"
+          >
+            <div className="row align-items-center g-5 ps-lg-5 w-100 m-0 sub-container">
+              {/* Left Section */}
+              <div className="col-lg-6 text-white text-center HeroMainHead text-lg-start w-100 left-sideSubContainer">
+                {/* Desktop-only heading */}
+                <h1 className="desktop-only font-seasons intro_h">
+                  4BHK Gated
+                  <br />
+                  Villa Community in
+                  <br />
+                  Adibatla
+                </h1>
+
+                {/* Existing heading */}
+                <h1 className="font-seasons intro_h">
+                  4BHK
+                  <br />
+                  GATED VILLA
+                  <br />
+                  COMMUNITY IN
+                  <br />
+                  ADIBATLA
+                </h1>
+                <p
+                  className="intro_desc"
+                  style={{ fontFamily: '"Nunito Sans", sans-serif' }}
+                >
+                  Experience 19.5 Acres Of  gated community living at <br />
+                  Urban Ranch
+                </p>
+                <button
+                  className="btn fw-bold px-4 py-2 intro_btn"
+                  style={{
+                    backgroundColor: "white",
+                    borderWidth: "1px",
+                  }}
+                >
+                  Download Brochure
+                </button>
+                <div className="mt-3 mt-lg-5">
+                  <img
+                    alt="logo"
+                    width={54}
+                    height={26}
+                    className="img-fluid me-4"
+                    src="https://urbanranch.irarealty.in/_next/static/media/logohmobile.45a5015e.webp"
+                  />
+                  <img
+                    alt="logo"
+                    width={151}
+                    height={60}
+                    className="img-fluid"
+                    src="https://urbanranch.irarealty.in/_next/static/media/ihlogomobile.111736a5.webp"
+                  />
+                </div>
+              </div>
+
+              {/* Right Form */}
+              <div>
+                <div
+                  className="introForm bg-white shadow p-4 p-lg-5 d-flex flex-column justify-content-between w-100 h-100 mt-0"
+                  style={{
+                    maxWidth: "474px",
+                    maxHeight: "438px",
+                    backgroundColor: "#cd9c40",
+                  }}
+                >
+                  <h2 className="text-center text-dark form-heading">
+                    Unlock Early Access
+                  </h2>
+                  <form>
+                    <div className="row g-3 mb-3 mt-3 mt-lg-4">
+                      <div className="col-6">
+                        <input
+                          className="form-controlHero introinput"
+                          placeholder="Name"
+                          required
+                          type="text"
+                        />
+                      </div>
+                      <div className="col-6">
+                        <input
+                          className="form-controlHero introinput"
+                          placeholder="Mobile Number"
+                          required
+                          type="tel"
+                        />
+                      </div>
+                    </div>
+
+                    <div className="mb-3 position-relative">
+                      <div className="react-datepicker-wrapper">
+                        <div className="react-datepicker__input-container">
+                          <input
+                            placeholder="Select date"
+                            className="form-controlHero introinput"
+                            required
+                            type="text"
+                          />
+                        </div>
+                      </div>
+                      <FaCalendarAlt className="calendar-icon" />
+                    </div>
+
+                    <div className="mb-4">
+                      <input
+                        className="form-controlHero introinput"
+                        placeholder="Email ID"
+                        required
+                        type="email"
+                      />
+                    </div>
+
+                    <button
+                      type="submit"
+                      className="btn w-100 introFbtn"
+                      style={{ backgroundColor: "#cd9c40", color: "white" }}
+                    >
+                      Book a visit
+                    </button>
+                  </form>
+                </div>
+              </div>
+            </div>
+          </section>
+        </div>
+
+
+
+		//
+
+
+		      <style jsx>{`
+@media (min-width: 992px) {
+  .sub-container {
+    display: flex;
+    align-items: flex-start; /* Align tops */
+    justify-content: center; /* Center the pair horizontally */
+    gap: 2rem; /* Space between left and form */
+  }
+
+  /* Reduce left section width */
+  .left-sideSubContainer {
+    flex: 0 0 60%; /* Take ~60% of row */
+    max-width: 60%;
+  }
+
+  /* Make heading+desc+btn+icons stack nicely */
+  .left-sideSubContainer > * {
+    max-width: 80%; /* Keep text narrower for readability */
+  }
+
+  /* Form beside it */
+  .introForm {
+    flex: 0 0 40%; /* Take ~40% of row */
+    max-width: 40%;
+    height: auto;
+    align-self: flex-start; /* Stick to top of left section */
+  }
+}
+
+
+    /* Show desktop-only heading on desktop */
+    .desktop-only {
+      display: block;
+    }
+
+    /* Hide mobile heading on desktop */
+    .intro_h:not(.desktop-only) {
+      display: none;
+    }
+
+    /* Paragraph full width + bigger font */
+    .intro_desc {
+      width: 100%;
+      font-size: 18px;
+      line-height: 1.2;
+    }
+  }
+
+  /* Hide desktop-only heading on mobile */
+  .desktop-only {
+    display: none;
+  }
+`}</style>

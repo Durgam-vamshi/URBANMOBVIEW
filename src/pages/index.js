@@ -17,6 +17,10 @@ import StartupModal from "@/Components/formpopup";
 import ContactIraMob from "@/Components/ContactIraMob";
 import AboutMob from "@/Components/AboutMob";
 import Amenities from "@/Components/Amenities";
+import MDesk from "@/Components/MDesk";
+import MasterPlanWrapper from "@/Components/MasterPlanWrapper";
+import MobDeskIraHero from "@/Components/MobDeskIraHero";
+
 
 const Footer = dynamic(() => import("@/Components/Footer"), { ssr: true });
 const FloorPlans = dynamic(() => import("@/Components/FloorPlans"), { ssr: true });
@@ -37,13 +41,14 @@ export default function Home() {
     <>
       <div className={` `}>
         <div className={styles.bodyComp}>
-          <MobIraHeroSection />
+          <MobDeskIraHero />
+          {/* <MobIraHeroSection /> */}
           <VillaSpecs />
           <UrbanRanch />
           <Amenities />
           <Gallery />
           <SmartLiving />
-          <MasterPlan />
+          <MasterPlanWrapper />
           <FloorPlans />
           <LocationAdvantages />
           <CustomerTestimonials />

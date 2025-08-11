@@ -1,0 +1,36 @@
+@media(min-width:992px) {
+    .Home_main__2uIek {
+        background: linear-gradient(to bottom right, rgba(0, 0, 0, .6), rgba(0, 0, 0, 0)), url("https://urbanranch.irarealty.in/_next/static/media/c5.4d87c244.webp");
+        background-size: cover;
+        background-position: 50%;
+        background-repeat: no-repeat;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        width: 100vw;
+    }
+}
+
+
+
+
+
+
+@media(max-width:600px){
+        .Home_main__2uIek {
+        background: linear-gradient(0deg, rgba(0, 0, 0, .8), rgba(0, 0, 0, 0)), url("https://urbanranch.irarealty.in/_next/static/media/mobilehomebg.35d8ef8e.webp");
+        background-size: cover;
+        background-position: 50%;
+        background-repeat: no-repeat;
+    }
+}
+
+@media(max-width:400px){
+    .Home_main__2uIek{
+        padding:0;
+
+    }
+}
+

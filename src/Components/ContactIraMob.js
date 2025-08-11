@@ -1,3 +1,5 @@
+
+
 import React from 'react';
 import "../Iracss/ContactIraMob.css"
 
@@ -10,6 +12,17 @@ const ContactIraMob = () => {
     >
       <div className="ContactContainer container">
         <div className="ContactRow row px-3 align-items-start justify-content-center">
+
+          {/* Right Column (Image - Only Desktop) */}
+          <div className="col-lg-5 d-none d-lg-block">
+            <img
+              src="https://urbanranch.irarealty.in/_next/static/media/c6.a2cd09fc.webp"
+              alt="Urban Ranch"
+              className="img-fluid"
+            />
+          </div>
+
+          {/* Left Column (Form) */}
           <div className="ContactCol col-lg-7">
             <h1 className="ContactTitle fw-bold mb-3 contactus_title">Ready to Make a Move?</h1>
             <p className="ContactSubtitle mb-4 contactus_sh">
@@ -70,7 +83,7 @@ const ContactIraMob = () => {
                   className="form-check-input checkboX"
                   id="authorization"
                   type="checkbox"
-                  style={{ backgroundColor: 'white'}}
+                  style = {{backgroundColor:'transparent'}}
                 />
                 <label className="form-check-label checkLabel" htmlFor="authorization">
                   I authorize representatives of Urban Ranch to Call, SMS, Email or WhatsApp me about its products
@@ -78,20 +91,28 @@ const ContactIraMob = () => {
                 </label>
               </div>
 
+
+
               <div className="ContactButtons d-flex flex-nowrap gap-3 justify-content-start">
                 <button type="submit" className="custom-btn contactus_s_btn">
-                  Book a visit
+                  {/* Large device text */}
+                  <span className="d-none d-lg-inline">Schedule Your Site Visit</span>
+                  {/* Small device text */}
+                  <span className="d-inline d-lg-none">Book a Visit</span>
                 </button>
                 <button type="button" className="custom-btn contactus_fp_btn">
                   Download Floor Plans
                 </button>
               </div>
+
+
             </form>
           </div>
+
         </div>
       </div>
     </div>
   );
 };
 
-export default ContactIraMob
+export default ContactIraMob;

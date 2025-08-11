@@ -1,0 +1,44 @@
+             {/* Desktop View */}
+                                <div className="mt-3 mt-lg-5 d-block d-lg-block">
+                                    <img
+                                        alt="logo"
+                                        width={90}
+                                        height={43}
+                                        decoding="async"
+                                        data-nimg="1"
+                                        className="img-fluid me-4"
+                                        src="https://urbanranch.irarealty.in/_next/static/media/logodesktop.91d50d06.webp"
+                                        style={{ color: "transparent" }}
+                                    />
+                                    <img
+                                        alt="logo"
+                                        width={252}
+                                        height={100}
+                                        decoding="async"
+                                        data-nimg="1"
+                                        className="img-fluid"
+                                        src="https://urbanranch.irarealty.in/_next/static/media/irlogodesktop.fc9d9f16.webp"
+                                        style={{ color: "transparent" }}
+                                    />
+                                </div>
+                                {/* mobile view */}
+                                <div className="mt-3 mt-lg-5 d-block-none ">
+      <img
+        alt="logo"
+        width={54}
+        height={26}
+        decoding="async"
+        className="img-fluid me-4"
+        src=""
+        style={{ color: "transparent" }}
+      />
+      <img
+        alt="logo"
+        width={151}
+        height={60}
+        decoding="async"
+        className="img-fluid"
+        src="/_next/static/media/ihlogomobile.111736a5.webp"
+        style={{ color: "transparent" }}
+      />
+    </div>

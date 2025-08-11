@@ -1,230 +1,136 @@
-"use client";
 
-import { useState, useRef, useEffect } from "react";
-import Image from "next/image";
-import gf from "../assets/UrImages/desktop/gfdesktop.webp";
-import ff from "../assets/UrImages/desktop/ffdesktop.webp";
-import img6 from "../assets/Vector.webp";
-import { IoChevronBack, IoChevronForward } from "react-icons/io5";
+
+import React from "react";
+import "../Iracss/FloorPlans.css"
 
 export default function FloorPlans() {
-  const data = [
-    {
-      id: 1,
-      type: "Type‑1",
-      name: "East Facing Villa",
-      floor: [
-        { floor_name: "Ground Floor", built_up_area: "1523.32 SQ.FT", image: gf },
-        { floor_name: "First Floor", built_up_area: "1551.31 SQ.FT", image: ff },
-      ],
-    },
-    {
-      id: 2,
-      type: "Type‑1",
-      name: "East Facing Villa",
-      floor: [
-        { floor_name: "First Floor", built_up_area: "1551.31 SQ.FT", image: ff },
-        { floor_name: "Ground Floor", built_up_area: "1523.32 SQ.FT", image: gf },
-      ],
-    },
-  ];
-
-  const [activeIndex, setActiveIndex] = useState(0);
-  const [modalImage, setModalImage] = useState(null);
-  const modalRef = useRef(null);
-  const modalInstance = useRef(null);
-  const handleDownload = () => {
-    const link = document.createElement("a");
-    link.href = "/FloorPlans.pdf";
-    link.download = "Floor Plans.pdf";
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-  };
-  const handlePrev = () =>
-    setActiveIndex((prev) => (prev - 1 + data.length) % data.length);
-  const handleNext = () =>
-    setActiveIndex((prev) => (prev + 1) % data.length);
-
-  const handleImageClick = (image) => {
-    setModalImage(image);
-  };
-
-  const handleClose = () => {
-    modalInstance.current?.hide();
-  };
-
-  useEffect(() => {
-    if (!modalImage) return;
-
-    import("bootstrap/js/dist/modal").then(({ default: Modal }) => {
-      if (modalRef.current) {
-        modalInstance.current = new Modal(modalRef.current, {
-          backdrop: "static",
-          keyboard: false,
-        });
-        modalInstance.current.show();
-
-        // Lock scroll
-        document.body.style.overflow = "hidden";
-
-        modalRef.current.addEventListener(
-          "hidden.bs.modal",
-          () => {
-            setModalImage(null);
-            document.body.style.overflow = "";
-          },
-          { once: true }
-        );
-      }
-    });
-  }, [modalImage]);
-
-  const villa = data[activeIndex];
-
   return (
     <div
       id="floor-plans"
       className="py-5 mb-5 text-white text-center"
       style={{
-        background: "linear-gradient(to bottom, #CD9C40 70%, #158A44 30%)",
+        background: "linear-gradient(rgb(205, 156, 64) 70%, rgb(21, 138, 68) 30%)",
         position: "relative",
       }}
     >
-      {/* Decorations */}
-      <Image
-        src={img6}
+      <img
         alt="Decoration"
-        width={162}
-        height={145}
+        loading="lazy"
+        width="162"
+        height="145"
+        decoding="async"
+        data-nimg="1"
         className="position-absolute start-0"
-        style={{ top: 0, zIndex: 0 }}
+        src="https://urbanranch.irarealty.in/_next/static/media/Vector.faabbda7.webp"
+        style={{ color: "transparent", top: 0, zIndex: 0 }}
       />
-      <Image
-        src={img6}
+
+      <img
         alt="Decoration"
-        width={162}
-        height={145}
+        loading="lazy"
+        width="162"
+        height="145"
+        decoding="async"
+        data-nimg="1"
         className="position-absolute end-0"
-        style={{ top: 0 }}
+        src="https://urbanranch.irarealty.in/_next/static/media/Vector.faabbda7.webp"
+        style={{ color: "transparent", top: 0 }}
       />
 
       <div className="container">
         <div className="px-3">
-          <h1 className="fw-bold mb-3 Heading" style={{ position: "relative", zIndex: 10 }}>
-            Spacious by Design.&nbsp;Smart by Default.
+          <h1 className="fw-bold mb-3 Heading" style={{ zIndex: 10, position: "relative" }}>
+            Spacious by Design.{"\u00A0"}Smart by Default.
           </h1>
+
           <p className="fs-4 mb-4 floorplanssheading">Choose from East &amp; West‑facing villas:</p>
-          <button onClick={handleDownload} className="btn btn-light text-warning fw-semibold px-4 mb-5">
+          {/* 
+          <button className="btn btn-light text-warning fw-semibold px-4 mb-5">
+            Download Floor Plans
+          </button> */}
+
+
+          <button
+            className="btn btn-light text-warning fw-semibold px-4 mb-5 btn-download"
+          >
             Download Floor Plans
           </button>
 
-          <div className="d-flex align-items-center justify-content-between">
+
+
+          <div className="d-flex align-items-center justify-content-between" style={{ width: "100%" }}>
             <button
               className="btn border-0 d-flex align-items-center justify-content-center"
-              onClick={handlePrev}
-              style={{
-                width: 33,
-                height: 33,
-                borderRadius: "50%",
-                backgroundColor: "rgba(255, 255, 255, 0.3)",
-                color: "white",
-                padding: 0,
-              }}
+              style={{ width: 33, height: 33, borderRadius: "50%", backgroundColor: "rgba(255, 255, 255, 0.3)", color: "white", padding: 0 }}
+              aria-label="previous"
             >
-              <IoChevronBack size={18} />
+              <svg stroke="currentColor" fill="currentColor" strokeWidth="0" viewBox="0 0 512 512" height="18" width="18" xmlns="http://www.w3.org/2000/svg">
+                <path fill="none" strokeLinecap="round" strokeLinejoin="round" strokeWidth="48" d="M328 112 184 256l144 144"></path>
+              </svg>
             </button>
 
-            {/* Villa Card */}
+
             <div className="d-flex flex-column flex-lg-row align-items-start justify-content-between text-dark p-4 rounded w-100">
               <div className="text-lg-end text-light pt-3">
-                <h2 className="fw-bold villa_type_dv">{villa.type}</h2>
-                <h4 className="fw-bold villa_name_dv" style={{ whiteSpace: "nowrap" }}>{villa.name}</h4>
-                <p className="floor_dv">{villa.floor[0].floor_name}</p>
-                <p className="villa_bv_dv fw-bold">
-                  Built-up Area:<br /><span style={{ fontWeight: 200 }}>{villa.floor[0].built_up_area}</span>
+                <h2 className="fw-bold villa_type_dv">Type‑1</h2>
+                <h4 className="fw-bold villa_name_dv" style={{ whiteSpace: "nowrap" }}>
+                  East Facing Villa
+                </h4>
+                <p className="floor_dv">Ground Floor</p>
+                <p className="villa_bv_dv" style={{ fontWeight: "bold" }}>
+                  Built-up Area:
+                  <br />
+                  <span style={{ fontWeight: 200 }}>1523.32 SQ.FT</span>
                 </p>
               </div>
 
-              <Image
-                src={villa.floor[0].image}
-                alt={`${villa.floor[0].floor_name} plan`}
-                className="img-fluid rounded"
-                style={{ cursor: "pointer" }}
-                onClick={() => handleImageClick(villa.floor[0].image)}
+              <img
+                alt="Ground Floor plan"
+                loading="lazy"
+                width="278"
+                height="354"
+                decoding="async"
+                data-nimg="1"
+                className="img-fluid rounded pe-2"
+                src="https://urbanranch.irarealty.in/_next/static/media/gfdesktop.433ec956.webp"
+                style={{ color: "transparent" }}
               />
-              <Image
-                src={villa.floor[1].image}
-                alt={`${villa.floor[1].floor_name} plan`}
+
+              <img
+                alt="First Floor plan"
+                loading="lazy"
+                width="274"
+                height="348"
+                decoding="async"
+                data-nimg="1"
                 className="img-fluid rounded"
-                style={{ cursor: "pointer" }}
-                onClick={() => handleImageClick(villa.floor[1].image)}
+                src="https://urbanranch.irarealty.in/_next/static/media/ffdesktop.1f8f1765.webp"
+                style={{ color: "transparent" }}
               />
 
               <div className="text-lg-start text-light pt-3">
-                <h2 className="fw-bold villa_type_dv">{villa.type}</h2>
-                <h4 className="fw-bold villa_name_dv" style={{ whiteSpace: "nowrap" }}>{villa.name}</h4>
-                <p className="floor_dv">{villa.floor[1].floor_name}</p>
-                <p className="villa_bv_dv fw-bold">
-                  Built-up Area:<br /><span style={{ fontWeight: 200 }}>{villa.floor[1].built_up_area}</span>
+                <h2 className="fw-bold villa_type_dv">Type‑1</h2>
+                <h4 className="fw-bold villa_name_dv" style={{ whiteSpace: "nowrap" }}>
+                  East Facing Villa
+                </h4>
+                <p className="floor_dv">First Floor</p>
+                <p className="villa_bv_dv" style={{ fontWeight: "bold" }}>
+                  Built-up Area:
+                  <br />
+                  <span style={{ fontWeight: 200 }}>1551.31 SQ.FT</span>
                 </p>
               </div>
             </div>
 
             <button
               className="btn border-0 d-flex align-items-center justify-content-center"
-              onClick={handleNext}
-              style={{
-                width: 33,
-                height: 33,
-                borderRadius: "50%",
-                backgroundColor: "rgba(255, 255, 255, 0.3)",
-                color: "white",
-                padding: 0,
-              }}
+              style={{ width: 33, height: 33, borderRadius: "50%", backgroundColor: "rgba(255, 255, 255, 0.3)", color: "white", padding: 0 }}
+              aria-label="next"
             >
-              <IoChevronForward size={18} />
+              <svg stroke="currentColor" fill="currentColor" strokeWidth="0" viewBox="0 0 512 512" height="18" width="18" xmlns="http://www.w3.org/2000/svg">
+                <path fill="none" strokeLinecap="round" strokeLinejoin="round" strokeWidth="48" d="m184 112 144 144-144 144"></path>
+              </svg>
             </button>
-          </div>
-        </div>
-      </div>
-
-      {/* Modal */}
-      <div
-        className={`modal fade ${modalImage ? "show d-block" : ""}`}
-        ref={modalRef}
-        tabIndex="-1"
-        aria-hidden="true"
-        style={{
-          backgroundColor: "rgba(0, 0, 0, 0.8)",
-          position: "fixed",
-          top: 0,
-          left: 0,
-          width: "100vw",
-          height: "100vh",
-          zIndex: 1055,
-        }}
-      >
-        <div className="modal-dialog modal-dialog-centered modal-xl">
-          <div className="modal-content bg-transparent border-0 position-relative">
-            <button
-              type="button"
-              onClick={handleClose}
-              className="position-absolute top-0 end-0 m-2 btn-close btn-close-white"
-              style={{ zIndex: 10 }}
-              aria-label="Close"
-            ></button>
-
-            <div className="modal-body p-0 overflow-auto text-center">
-              {modalImage && (
-                <Image
-                  src={modalImage}
-                  alt="Full-size floor plan"
-                  className="img-fluid w-100"
-                  style={{ maxHeight: "88vh", objectFit: "contain" }}
-                />
-              )}
-            </div>
           </div>
         </div>
       </div>

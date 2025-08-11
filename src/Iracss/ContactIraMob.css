@@ -94,3 +94,13 @@
         border-radius: 5px;
     }
 }
+
+@media(min-width:992px){
+    .contactus_s_btn{
+        height: 60px;
+    }
+    
+    .contactus_fp_btn{
+        height:60px;
+    }
+}

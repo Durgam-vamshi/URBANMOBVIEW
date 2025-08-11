@@ -56,3 +56,32 @@
         align-items: center;
     }
 }
+
+@media(min-width:992px) {
+    .title-container {
+        height: 50px;
+        border-radius: 5px;
+        display: flex;
+        margin-bottom: 10px;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .AbTbg {
+        width: 197px !important;
+    }
+
+    .AboutIcon {
+        height: 38px !important;
+        width: 38px !important;
+    }
+
+    svg {
+        height: 26;
+        width: 26;
+    }
+
+    .AboutProjectText {
+        color: #000 !important;
+    }
+}

@@ -12,6 +12,9 @@ import villaAreaIcon from "../assets/specicons/villaarea.png";
 import structureIcon from "../assets/specicons/structure.png";
 import clubhouseIcon from "../assets/specicons/clubhouse.png";
 import { useMediaQuery } from "react-responsive";
+import villaspecificationsdesk from "../../src/assets/villaspecsdesk/villaspecificationsdesk.webp"
+import { Onest } from "next/font/google";
+import "../Iracss/VillaSpec.css"
 
 
 export default function VillaSpecs() {
@@ -37,14 +40,39 @@ export default function VillaSpecs() {
 
           <div className="row align-items-start gap-3 gap-lg-0">
             <div className="col-lg-7 d-flex flex-column gap-3">
+
+
               <h3 className="fw-bold mb-0 Heading">
                 {isMobile ? <>
-                  Designed for Comfort, <br />Built with Intention</> : <>
-                  4BHK Gated Villa  <br />Community in Adibatla</>}
+                  Designed for Comfort,<br />
+                  Built
+                  with Intention</>
+                  : <>
+                    Designed for Comfort, Built <br />
+                    with Intention</>
+
+                }
               </h3>
-              {isMobile ? null : <p className=" villadesc">
-                Searching for 4 BHK villas for sale in Hyderabad that feel spacious and soulful? Look no further.
+              {isMobile ? null : <p className=" villadesc" >
+                Searching for 4 BHK villas for sale in Hyderabad that feel 
+                spacious and <br/>
+                 soulful? Look no further.
               </p>}
+
+
+              {/* <h3 className="fw-bold mb-0 Heading">
+                Designed for Comfort, Built <br />
+                with Intention
+              </h3> */}
+              {/* 
+              {isMobile ? null : <p className=" villadesc">
+                Searching for 4 BHK villas for sale in Hyderabad that feel
+                <br />
+                spacious and soulful? Look no further.
+              </p>} */}
+
+
+
 
               <div className="row gx-2 gx-lg-4 gy-2 gy-lg-4 mb-2 mb-lg-0 ">
                 {data.map((item) => (
@@ -67,11 +95,15 @@ export default function VillaSpecs() {
             </div>
 
             <div className="col-lg-5 position-relative d-flex flex-column align-items-center justify-content-center gap-2 ">
-
-
-
-              <img src="https://urbanranch.irarealty.in/_next/static/media/vsmobile.eeeaceed.webp" alt="" className="img-fluid rounded w-100" />
-
+              <Image
+                src={isMobile ? "https://urbanranch.irarealty.in/_next/static/media/vsmobile.eeeaceed.webp" :
+                  "https://urbanranch.irarealty.in/_next/static/media/c7.cd3dc491.webp"
+                }
+                alt=""
+                className="img-fluid rounded w-100"
+                width={100}
+                height={100}
+              />
 
             </div>
           </div>
@@ -81,3 +113,6 @@ export default function VillaSpecs() {
     </div>
   );
 }
+
+
+

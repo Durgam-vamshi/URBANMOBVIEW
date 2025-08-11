@@ -1,0 +1,10 @@
+@media (min-width: 992px) {
+  #floor-plans .btn-download {
+    font-size: 17px !important; /* adjust as needed */
+  }
+
+  svg{
+    height:18; 
+    width:18;
+  }
+}

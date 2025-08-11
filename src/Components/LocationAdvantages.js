@@ -4,7 +4,8 @@ import locationmv from "../assets/urmobile/lamobile.webp";
 import { GoCheckCircleFill } from "react-icons/go";
 import { useMediaQuery } from "react-responsive";
 import { openStartupModal } from "./formpopup";
-
+import "../Iracss/LocationAdvantages.css"
+import iraloca from "../../src/assets/iraloca.webp"
 
 export default function LocationAdvantages() {
   const isMobile = useMediaQuery({ query: "(max-width: 991px)" });
@@ -17,44 +18,53 @@ export default function LocationAdvantages() {
   ];
 
   return (
-    <div className= "py-4">
-    <div className="container ">
-      <div className="px-3">
-      <div className="row align-items-center flex-column-reverse flex-md-row ">
-        {/* Image Section */}
-        <div className="col-12 col-md-5 d-flex justify-content-center mt-4 px-2">
-          <Image src={issmallMobile?locationmv:location} alt="Location Advantages" className="img-fluid w-100" />
-        </div>
+    <div className="py-4">
+      <div className="container ">
+        <div className="px-3">
+          <div className="row align-items-center flex-column-reverse flex-md-row ">
+            {/* Image Section */}
+            <div className="col-12 col-md-5 d-flex justify-content-center mt-4 px-2">
 
-        {/* Text Content */}
-        <div className="col-12 col-md-7 px-2 ps-lg-5 ps-2">
-          <div className="LaHbg">
-            <p className=" fw-semibold mb-0 Title">Location Advantages</p>
+              <Image
+                src={issmallMobile ? locationmv : iraloca}
+                alt="Location Advantages"
+                className="img-fluid w-100 iralocdesk"
+                width={500}
+                height={500}
+              />
+
+
+            </div>
+
+            {/* Text Content */}
+            <div className="col-12 col-md-7 px-2 ps-lg-5 ps-2 location-desk">
+              <div className="LaHbg">
+                <p className=" fw-semibold mb-0 Title">Location Advantages</p>
+              </div>
+              <h1 className=" fw-bold mb-4 Heading">
+                Close to What Matters. <br className="d-none d-md-block" />
+                Away From What Doesn’t.
+              </h1>
+
+              <ul className="list-unstyled ">
+                {data.map((item, index) => (
+                  <li key={index} className="d-flex align-items-center mb-3">
+                    <GoCheckCircleFill className="text-success me-2 flex-shrink-0" size={isMobile ? 16 : 28} />
+                    <span className="la_li">
+                      <span className="fw-semibold" style={{ color: "#73788C" }}>{item.time}</span>
+                      <span className="text-dark"> {item.place}</span>
+                    </span>
+                  </li>
+                ))}
+              </ul>
+
+              <button className="btn mt-2 mt-lg-4 px-4 py-2 fw-semibold la_btn" onClick={openStartupModal}>
+                Why Adibatla?
+              </button>
+            </div>
           </div>
-          <h1 className=" fw-bold mb-4 Heading">
-            Close to What Matters. <br className="d-none d-md-block" />
-            Away From What Doesn’t.
-          </h1>
-
-          <ul className="list-unstyled ">
-            {data.map((item, index) => (
-              <li key={index} className="d-flex align-items-center mb-3">
-                <GoCheckCircleFill className="text-success me-2 flex-shrink-0" size={isMobile ? 16 : 28} />
-                <span className="la_li">
-                  <span className="fw-semibold" style={{ color: "#73788C" }}>{item.time}</span>
-                  <span className="text-dark"> {item.place}</span>
-                </span>
-              </li>
-            ))}
-          </ul>
-
-          <button className="btn mt-2 mt-lg-4 px-4 py-2 fw-semibold la_btn" onClick={openStartupModal}>
-            Why Adibatla?
-          </button>
         </div>
       </div>
-      </div>
-    </div>
     </div>
   );
 }

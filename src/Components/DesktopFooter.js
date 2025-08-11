@@ -7,26 +7,34 @@ import { openStartupModal } from "./formpopup";
 
 export default function DesktopFooter() {
   return (
-    <footer className="text-white pt-5 pb-5 px-3 px-xl-4" style={{ backgroundColor: "var(--amenitiesbg)" }}>
+    <footer
+      className="text-white pt-5 pb-5 px-3 px-xl-4"
+      style={{ backgroundColor: "var(--amenitiesbg)" }}
+    >
       <div className="container">
         <div className="px-3">
-          <div className="row gx-5 d-flex  justify-content-end align-items-start">
+          {/* align-items-stretch ensures both columns have same height */}
+          <div className="row gx-5 d-flex justify-content-end align-items-stretch">
             {/* Left Column */}
             <div className="col-md-4 col-lg-4 d-flex flex-column flex-xl-nowrap flex-wrap gap-4">
-              
-                <Image src={ftrimg1} alt="urban ranch logo" className="img-fluid" />
-              
+              <Image src={ftrimg1} alt="urban ranch logo" className="img-fluid" />
+
               <div className="d-flex align-items-center">
-              <Image src={ftrimg3} alt="IRA logo" className="img-fluid" />
+                <Image src={ftrimg3} alt="IRA logo" className="img-fluid" />
                 <Image src={ftrimg2} alt="Iron horse logo" className="img-fluid" />
-                </div>
-              <div className="d-flex flex-column gap-3" style={{ fontSize: 14, color: "#BDBDBD" }}>
-                <ul className="mb-2 list-unstyled" >
+              </div>
+
+              <div
+                className="d-flex flex-column gap-3"
+                style={{ fontSize: 14, color: "#BDBDBD" }}
+              >
+                <ul className="mb-2 list-unstyled">
                   <li>
                     <FaMapMarkerAlt className="me-2" />
                     <span>
                       4-49/2, Besides Anvaya Conventions Road, Financial District,
-                      Vattinagulapally, Hyderabad - 500 032, Telangana
+                      Vattinagulapally, Hyderabad - <br/>
+                      500 032, Telangana
                     </span>
                   </li>
                 </ul>
@@ -40,59 +48,58 @@ export default function DesktopFooter() {
                   </p>
                 </div>
               </div>
-
             </div>
 
-            {/* Right Column */}
-            <div className="col-md-4 col-lg-4 mt-5 mt-md-0">
-              <div className="d-flex flex-column mt-3 gap-5 gap-xxl-4">
-                <div className="d-flex gap-4 flex-column">
-                  {/* Quick Links */}
-                  
-                    <h5 style={{ fontSize: 20 }}>Quick Links</h5>
-                    <ul className="list-unstyled mt-4 d-flex flex-column gap-3 fw-light" style={{ fontSize: 14, color: "#BDBDBD" }}>
-                      <div className="row">
-                        <li className="col-6">
-                        <a href="#home" className="text-decoration-none" style={{ color: "#BDBDBD" }}>Home</a>
-                      </li>
-                      <li className="col-6">
-                        <a href="#contact-us" className="text-decoration-none" style={{ color: "#BDBDBD" }}>Contact Us</a>
-                      </li>
-                      </div>
-                      <div className="row">
-                        <li className="col-6">
-                        <a href="#floor-plans" className="text-decoration-none" style={{ color: "#BDBDBD" }}>Floor Plans</a>
-                      </li>
-                      
-                      <li className="col-6">
-                        <a href="https://irarealty.in/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-decoration-none" style={{ color: "#BDBDBD" }}>
-                          Privacy Policy
-                        </a>
-                      </li>
-                      </div>
-                      
-                    </ul>
-                  
+            {/* Middle Column */}
+            <div className="col-md-8 col-lg-8 mt-5 mt-md-0 d-flex flex-column">
+              <div className="d-flex justify-content-between flex-wrap gap-4">
+                {/* Quick Links */}
+                <div>
+                  <h5 style={{ fontSize: "20px" }}>Quick Links</h5>
+                  <ul
+                    className="list-unstyled mt-4 d-flex flex-column gap-3 fw-light"
+                    style={{ fontSize: "14px", color: "rgb(189, 189, 189)" }}
+                  >
+                    <li>
+                      <a href="#home" className="text-decoration-none" style={{ color: "rgb(189, 189, 189)" }}>Home</a>
+                    </li>
+                    <li>
+                      <a href="#floor-plans" className="text-decoration-none" style={{ color: "rgb(189, 189, 189)" }}>Floor Plans</a>
+                    </li>
+                    <li>
+                      <a href="#contact-us" className="text-decoration-none" style={{ color: "rgb(189, 189, 189)" }}>Contact Us</a>
+                    </li>
+                    <li>
+                      <a href="https://irarealty.in/privacy-policy" target="_blank" rel="noopener noreferrer" className="text-decoration-none" style={{ color: "rgb(189, 189, 189)" }}>Privacy Policy</a>
+                    </li>
+                  </ul>
                 </div>
 
-                {/* Disclaimer */}
-                <p className="fw-light mt-2" style={{ fontSize: 14, color: "#BDBDBD" }}>
-                  This is purely a conceptual presentation and not a legal offering.
-                  The promoters reserve the right to make changes in elevation,
-                  specifications, and plans as deemed fit.
-                </p>
-              </div>
-            </div>
-            <div className="col-md-4 col-lg-4 mt-5 mt-md-0">
-              <div className="d-flex flex-column mt-3 gap-5 gap-xxl-4">
-                <div className="d-flex justify-content-between flex-wrap gap-4">
-                  
-                  {/* Sales Expert Contact */}
-                  <div>
-                    <h5 style={{ fontSize: 20 }}>Talk to our sales expert</h5>
-                    <a href="#contact-us" className="text-white text-decoration-none">
+                {/* Social Media */}
+                <div>
+                  <h5 style={{ fontSize: "20px" }}>Social Media</h5>
+                  <ul
+                    className="list-unstyled mt-4 d-flex flex-column gap-3 fw-light"
+                    style={{ fontSize: "14px", color: "rgb(189, 189, 189)" }}
+                  >
+                    <li>
+                      <a href="https://www.facebook.com/IRARealtyIndia/" target="_blank" rel="noopener noreferrer" className="text-decoration-none" style={{ color: "rgb(189, 189, 189)" }}>Facebook</a>
+                    </li>
+                    <li>
+                      <a href="https://www.instagram.com/irarealtyindia" target="_blank" rel="noopener noreferrer" className="text-decoration-none" style={{ color: "rgb(189, 189, 189)" }}>Instagram</a>
+                    </li>
+                    <li>
+                      <a href="#" className="text-decoration-none" style={{ color: "rgb(189, 189, 189)" }}>Whatsapp</a>
+                    </li>
+                  </ul>
+                </div>
+
+                {/* Talk to Sales Expert */}
+                <div>
+                  <h5 style={{ fontSize: "20px" }}>Talk to our sales expert</h5>
+                  <a href="#contact-us" className="text-white text-decoration-none">
                     <button
-                    onClick={openStartupModal}
+                      onClick={openStartupModal}
                       className="btn text-white mt-4"
                       style={{
                         width: "300px",
@@ -104,16 +111,32 @@ export default function DesktopFooter() {
                     >
                       Click Here
                     </button>
-                    </a>
-                  </div>
+                  </a>
                 </div>
-
               </div>
+
+              {/* Footer Disclaimer at bottom */}
+              <p
+                className="fw-light"
+                style={{
+                  fontSize: "14px",
+                  color: "rgb(189, 189, 189)",
+                  marginTop:"85px"
+                }}
+              >
+                This is purely a conceptual presentation and not a legal offering. The
+                promoters reserve the right to make<br/>
+                 changes in elevation, specifications,
+                and plans as deemed fit.
+              </p>
             </div>
           </div>
 
           {/* Footer Bottom */}
-          <div className="d-flex justify-content-end pt-4" style={{ fontSize: 14, color: "#BDBDBD" }}>
+          <div
+            className="d-flex justify-content-end pt-4"
+            style={{ fontSize: 14, color: "#BDBDBD" }}
+          >
             <p className="mb-0">©2025 IRAREALTY</p>
           </div>
         </div>

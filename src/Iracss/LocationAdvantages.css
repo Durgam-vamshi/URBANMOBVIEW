@@ -1,0 +1,24 @@
+@media (min-width:768px) {
+    .col-md-7 {
+        flex: 0 0 auto;
+        width: 58.333333%;
+    }
+}
+
+
+@media(min-width:992px) {
+    .location-desk {
+        padding-left: 10px !important;
+    }
+
+    .iralocdesk {
+        border-radius: none !important;
+    }
+}
+
+
+@media (max-width: 767px) {
+    .iralocdesk {
+        border-radius: 10px !important;
+    }
+}
